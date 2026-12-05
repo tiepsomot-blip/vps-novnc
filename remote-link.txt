@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://grad-empty-adsl-was.trycloudflare.com/vnc.html
+URL       : https://elimination-warehouse-cosmetics-tooth.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-12-05 05:26:39
+Created   : 2026-12-05 18:35:28
 =======================================================
